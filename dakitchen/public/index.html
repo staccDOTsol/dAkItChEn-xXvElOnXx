@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dAkItChEn</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>dAkItChEn</h1>
+      <p class="subtitle">Lightweight AI Builder</p>
+
+      <label>API Key</label>
+      <input id="apiKey" type="password" placeholder="Paste API key" />
+
+      <label>Provider</label>
+      <select id="provider">
+        <option value="groq">groq</option>
+        <option value="openai_compatible">openai_compatible</option>
+      </select>
+
+      <label>Task</label>
+      <textarea id="task" rows="6" placeholder="Describe what you want..."></textarea>
+
+      <div class="row">
+        <label class="toggle-label">
+          <input id="viewerMode" type="checkbox" />
+          Viewer Mode
+        </label>
+        <button id="executeBtn">Execute</button>
+      </div>
+
+      <section>
+        <h2>Result</h2>
+        <pre id="result">Ready.</pre>
+      </section>
+
+      <section>
+        <h2>Viewer / Activity Log</h2>
+        <pre id="viewer"></pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
